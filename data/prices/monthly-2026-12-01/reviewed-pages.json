@@ -1,0 +1,47 @@
+[
+  {
+    "effective_date": "2026-12-01",
+    "id": "github-linux",
+    "provider": "GitHub",
+    "region": "global",
+    "retrieved_date": "2026-12-01",
+    "service": "Compute",
+    "sku": "actions_linux",
+    "source_digest": "e595466f8e5af23201a0479acb724fd36e71ab31cd741ca819fbae7f80da65dd",
+    "source_kind": "retrieval_snapshot",
+    "source_url": "https://docs.github.com/en/billing/reference/actions-runner-pricing",
+    "term": "on_demand",
+    "unit": "minute",
+    "usd": "0.006"
+  },
+  {
+    "effective_date": "2026-12-01",
+    "id": "vercel-cpu",
+    "provider": "Vercel",
+    "region": "iad1",
+    "retrieved_date": "2026-12-01",
+    "service": "Compute",
+    "sku": "active-cpu",
+    "source_digest": "c860f88f3700115cb361f614c4a4dc1ca12fdef865a78a0e0b848156f89bf3ba",
+    "source_kind": "retrieval_snapshot",
+    "source_url": "https://vercel.com/docs/pricing/serverless-functions",
+    "term": "on_demand",
+    "unit": "cpu_hour",
+    "usd": "0.128"
+  },
+  {
+    "effective_date": "2026-12-01",
+    "id": "vercel-memory",
+    "provider": "Vercel",
+    "region": "iad1",
+    "retrieved_date": "2026-12-01",
+    "service": "Compute",
+    "sku": "provisioned-memory",
+    "source_digest": "c860f88f3700115cb361f614c4a4dc1ca12fdef865a78a0e0b848156f89bf3ba",
+    "source_kind": "retrieval_snapshot",
+    "source_url": "https://vercel.com/docs/pricing/serverless-functions",
+    "term": "on_demand",
+    "unit": "gb_hour",
+    "usd": "0.0106"
+  }
+]
