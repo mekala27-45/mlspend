@@ -1,6 +1,15 @@
 import {test,expect} from '@playwright/test';
 const api='https://mlspend.vercel.app';
 
+test('December price history separates observed rate changes from frozen usage cost',async({page})=>{
+  await page.goto('price-history/');
+  await expect(page.getByText('1376 matched rows; 410 unpriced')).toBeVisible();
+  const spot=page.getByRole('row').filter({hasText:'azure-t4-spot'});
+  await expect(spot).toContainText('0.164059');
+  await expect(spot).toContainText('0.180418');
+  await expect(page.getByText(/There is no month-later observation yet/)).toHaveCount(0);
+});
+
 test('training admission recovers an uncertain request with the same identity',async({page})=>{
   const identities:string[]=[];
   await page.route(api+'/v1/simulation/**',async route=>{

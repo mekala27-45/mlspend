@@ -1,0 +1,13 @@
+{
+  "source_url": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonEC2/current/us-east-1/index.csv",
+  "response_sha256": "dabc2a84e5c259bb781b086301d5cc4ca771553f0a8274bf30bed5311fb2ea64",
+  "bytes": 303488307,
+  "header": [
+    "\"FormatVersion\",\"v1.0\"\n",
+    "\"Disclaimer\",\"This pricing list is for informational purposes only. All prices are subject to the additional terms included in the pricing pages on http://aws.amazon.com. All Free Tier prices are also subject to the terms included at https://aws.amazon.com/free/\"\n",
+    "\"Publication Date\",\"2026-12-01T18:00:56Z\"\n",
+    "\"Version\",\"20261201180056\"\n",
+    "\"OfferCode\",\"AmazonEC2\"\n"
+  ],
+  "preservation": "Selected source rows are preserved verbatim in candidate.json; full catalog was downloaded and hash-verified locally, not committed."
+}

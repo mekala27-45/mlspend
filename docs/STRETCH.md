@@ -9,7 +9,7 @@ The required release stays immutable. These features follow the separate plan in
 | Training budget guardrail | Deployed simulation accounts with atomic reservations, request replay and refusal above remaining forecast budget. No job is launched. |
 | Readback warehouse | Pinned public showback table, generated combined lock and validated catalog; discovery, guarded SQL and numeric readback pass in the consumer integration. |
 | Container and release hardening | Non-root container, read-only filesystem smoke test, restricted database grants and immutable baseline release. |
-| Price history | pending future observation; the required second observation cannot precede 2026-12-01. |
+| Price history | observed comparison; the required second observation cannot precede 2026-12-01. |
 
 ## Derived results and limits
 
@@ -39,6 +39,6 @@ python -m scripts.build_stretch
 
 The reviewed-pages file is a list of Price records transcribed from the captured GitHub and Vercel pages. Its source URLs, hashes and retrieval dates must match the candidate. Omit this option to retain the earlier page rates, which remain stale for the comparison.
 
-The new book and comparison are immutable once written. The comparison holds the original portfolio quantities fixed and rederives the price-history page from both locks. Missing quantities, stale rows and changed identities stay unpriced. Carried GitHub and Vercel rows retain their original retrieval dates and cannot count as fresh observations without new reviewed evidence. The December comparison remains outstanding; no complete optional release is claimed before it exists.
+The new book and comparison are immutable once written. The comparison holds the original portfolio quantities fixed and rederives the price-history page from both locks. Missing quantities, stale rows and changed identities stay unpriced. Carried GitHub and Vercel rows retain their original retrieval dates and cannot count as fresh observations without new reviewed evidence. The month-later comparison is recorded; only its matched subset is priced.
 
 mlspend is a portfolio demonstration. Its platform costs are simulated with known truth. Its portfolio costs are shadow estimates of public project usage at published list prices; nobody paid these amounts. No figure is a quote, an invoice or financial advice.
